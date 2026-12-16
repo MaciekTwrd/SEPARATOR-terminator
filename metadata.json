@@ -1,0 +1,6 @@
+{
+  "name": "StemLab — Analizator Jakości Instrumentali",
+  "description": "Precyzyjna analiza akustyczna, widmowa i odsłuchowa odseparowanych ścieżek instrumentalnych.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
